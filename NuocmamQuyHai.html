@@ -1,0 +1,623 @@
+<!DOCTYPE html><html class="light" lang="vi" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Quy Hải - Tinh hoa nước mắm truyền thống Việt Nam</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#755b00",
+                        "on-surface-variant": "#504441",
+                        "surface-container-highest": "#e4e2dd",
+                        "secondary-fixed": "#ffe08f",
+                        "outline": "#827470",
+                        "on-surface": "#1b1c19",
+                        "on-tertiary-container": "#8dbec0",
+                        "on-tertiary-fixed": "#002021",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#b9ecee",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#fed977",
+                        "on-secondary-fixed": "#241a00",
+                        "on-background": "#1b1c19",
+                        "background": "#fbf9f4",
+                        "on-tertiary-fixed-variant": "#1a4e50",
+                        "on-primary-fixed": "#2c160e",
+                        "surface": "#fbf9f4",
+                        "surface-container-low": "#f5f3ee",
+                        "tertiary-fixed-dim": "#9ecfd1",
+                        "surface-container-high": "#eae8e3",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#e7bdb1",
+                        "on-primary-container": "#d4ada1",
+                        "tertiary-container": "#1b4e50",
+                        "on-secondary-fixed-variant": "#584400",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#30312e",
+                        "outline-variant": "#d4c3be",
+                        "surface-tint": "#77574d",
+                        "primary-fixed-dim": "#e7bdb1",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dbdad5",
+                        "secondary-fixed-dim": "#e6c363",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#ffdbd0",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f2f1ec",
+                        "tertiary": "#003739",
+                        "primary-container": "#5d4037",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e4e2dd",
+                        "on-primary-fixed-variant": "#5d4037",
+                        "primary": "#442a22",
+                        "surface-container": "#f0eee9",
+                        "surface-bright": "#fbf9f4",
+                        "on-secondary-container": "#785d00",
+                        "amber-rich": "#c27803",
+                        "sea-deep": "#1a4e50"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "container-max": "1200px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "body-md": ["Work Sans"],
+                        "display-lg-mobile": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "body-lg": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-texture {
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+        }
+        .text-glow {
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(68,42,34,0.4), rgba(68,42,34,0.7));
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container antialiased">
+<!-- Header / TopNavBar -->
+<header class="backdrop-blur-lg sticky top-0 z-50 transition-all duration-300 border-b border-outline-variant/30 py-2 shadow-lg bg-white/95" id="main-header">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-3 md:py-4 max-w-container-max mx-auto">
+<div class="flex items-center"><a class="flex items-center hover:opacity-90 transition-opacity" href="#"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf-AJxu5TXkZ6xo6ThcaXXEceaKTS1eVDmZzpOyl8B1SQ2COTWM2hc3aOoMJfZvMNFRRP99r8pUoezAk2GB87C_3leC26IbcMVxLrWJ0UjQ3ClffZgssHQs_5p4N9_kr2zIJFVxNPRdQLn9oESzONly0nk4VFjNfWIBsA44gUIhbPqrTvaOnAUcSalwhte0vxRki0dlrlYLYSi_ZMursu83sEVj3hSLRvVt9NPeQCn4QO-_Fdegtcky-Rmv7EYSR4V_xyiLNQGrcU" alt="Quy Hải Logo" class="h-12 w-auto object-contain" style="mix-blend-mode: multiply;"></a></div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-10">
+<a class="text-primary font-semibold border-b-2 border-primary font-headline-sm text-[15px] py-1 transition-all" href="#">Trang chủ</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-sm text-[15px] py-1" href="#">Giới thiệu</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-sm text-[15px] py-1" href="#">Sản phẩm</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-sm text-[15px] py-1" href="#">Tin tức</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-sm text-[15px] py-1" href="#">Liên hệ</a>
+</div>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Nước mắm Quy Hải - Tinh hoa ẩm thực Việt" class="w-full h-full object-cover scale-105 animate-[pulse_20s_infinite]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3QsaDo1OWXYLwjDyNM0nNjOURVnvNsN2_0TMwwJKd9O0bcEP6XIq2LgfQmAX57BxLa1ZroxZX7GBJNzAiGFuzy8YHbaDNFIZ8hhtg2InLH-mA0t_r2nxbUWaSNtIsMUIDMKJafNfaGSwCh_TjBw8XD_Y6a8XaRfT50pk1CVDZQGbkstBzuX2EH8iDSjv8xrSvzVRFxVk0TYnt-pEusz069HsNOzVWDYl2OmgRxKJUumTThanWrjlDQoOzKfOuDknhDRdfyY4w8Rw">
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile max-w-4xl mx-auto">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-8 text-glow leading-tight">Nước mắm Quy Hải - Đậm vị truyền thống Bình Định</h1>
+<p class="font-body-md text-body-lg text-white/95 mb-12 max-w-2xl mx-auto drop-shadow-sm leading-relaxed">Được chắt lọc từ cá cơm tươi và muối biển tự nhiên qua quy trình ủ chượp truyền thống. Mỗi chai nước mắm không chỉ là một sản phẩm gia vị mà còn chứa đựng nét đẹp văn hóa ẩm thực và tâm huyết của người dân miền biển.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="w-full sm:w-auto bg-amber-rich text-white px-10 py-4 rounded-full font-headline-sm text-body-md hover:bg-amber-rich/90 hover:-translate-y-0.5 transition-all shadow-xl active:scale-95">
+                Khám phá sản phẩm
+            </button>
+<button class="w-full sm:w-auto border-2 border-white/80 text-white px-10 py-4 rounded-full font-headline-sm text-body-md hover:bg-white hover:text-primary transition-all active:scale-95">
+                Đặt hàng ngay
+            </button>
+</div>
+</div>
+</section>
+<!-- Introduction Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface grain-texture relative overflow-hidden">
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+<div class="order-2 lg:order-1">
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md lg:text-display-lg text-primary mb-8">Về Quy Hải</h2>
+<p class="font-body-md text-body-lg text-on-surface-variant mb-10 leading-relaxed text-justify" style="text-align: justify;">Quy Hải là thương hiệu nước mắm truyền thống Bình Định được sản xuất từ cá cơm tươi và muối biển tự nhiên theo phương pháp ủ chượp truyền thống. Chúng tôi gìn giữ hương vị nước mắm nguyên chất của vùng biển Tam Quan, mang đến sản phẩm chất lượng cho mọi gia đình Việt.</p>
+<div class="grid grid-cols-1 gap-10 mb-12 border-l-4 border-amber-rich pl-8">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-3">Tầm nhìn</h4>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed text-justify">Trở thành thương hiệu nước mắm truyền thống được nhiều người tiêu dùng Việt Nam tin tưởng và lựa chọn nhờ chất lượng và hương vị đậm đà đặc trưng miền Trung.</p>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-3">Sứ mệnh</h4>
+<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed text-justify">Mang đến cho khách hàng sản phẩm nước mắm chất lượng, an toàn, giữ trọn hương vị truyền thống và góp phần gìn giữ nghề làm nước mắm truyền thống.</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-y-8 gap-x-4">
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-amber-rich/10 flex items-center justify-center group-hover:bg-amber-rich/20 transition-colors">
+<span class="material-symbols-outlined text-amber-rich">phishing</span>
+</div>
+<span class="font-label-caps text-[11px] uppercase tracking-wider text-primary font-bold">100% Cá cơm tươi</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-amber-rich/10 flex items-center justify-center group-hover:bg-amber-rich/20 transition-colors">
+<span class="material-symbols-outlined text-amber-rich">eco</span>
+</div>
+<span class="font-label-caps text-[11px] uppercase tracking-wider text-primary font-bold">Ủ chượp truyền thống</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-amber-rich/10 flex items-center justify-center group-hover:bg-amber-rich/20 transition-colors">
+<span class="material-symbols-outlined text-amber-rich">verified_user</span>
+</div>
+<span class="font-label-caps text-[11px] uppercase tracking-wider text-primary font-bold">Không chất bảo quản</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-amber-rich/10 flex items-center justify-center group-hover:bg-amber-rich/20 transition-colors">
+<span class="material-symbols-outlined text-amber-rich">restaurant</span>
+</div>
+<span class="font-label-caps text-[11px] uppercase tracking-wider text-primary font-bold">Đậm đà hương vị Việt</span>
+</div>
+</div>
+</div>
+<div class="relative order-1 lg:order-2">
+<div class="absolute -inset-4 bg-amber-rich/5 rounded-3xl -rotate-2"></div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700 border-[12px] border-white p-6 bg-surface-container-low">
+<img alt="Chai nước mắm Quy Hải trên thùng gỗ truyền thống" class="w-full h-full object-contain mx-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl8j-THANaZeeVzDp9Xial9z5J8P6wJI_IjRb6HTjaa6PIyXPTHHSRIxxt4MWdv5L2WNafHJ3O6FzBNaTKScMpTnwyDGKBomAEgXNozoHwfxuNVg4zjhglhcbrRb6aS-rOQw3G5jRYu1xee_2CK0zQ5hLB6iHgln0Ev2_g03TdX5En0SrchPVPNtw8foNlIBkVIn2EK_QIM9Z7YUTQGbVTKEa0LR-hulCufbVFRv-91nzZBbi0MwKThBAw-22yMJ0Wnlr4sDlztPI" style="max-height: 500px;">
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-section-gap bg-surface-container-low">
+
+<div class="max-w-container-max mx-auto">
+
+<div class="text-center mb-12">
+
+<h2 class="font-display-lg text-primary">
+
+Tại sao khách hàng lựa chọn Quy Hải?
+
+</h2>
+
+<p class="font-body-md text-on-surface-variant max-w-3xl mx-auto">
+
+Quy Hải không chỉ mang đến nước mắm truyền thống Bình Định chất lượng mà còn hướng đến trải nghiệm mua sắm thuận tiện, sản phẩm an toàn và hương vị đậm đà cho mọi gia đình Việt.
+
+</p>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-10">
+
+<div class="bg-white p-8 rounded-3xl">
+
+<h3 class="text-headline-sm font-bold text-primary mb-5">
+
+🎯 Mục tiêu 
+
+</h3>
+
+<ul class="space-y-3">
+
+<li>✔ Giới thiệu thương hiệu Quy Hải.</li>
+
+<li>✔ Tăng nhận diện nước mắm truyền thống Bình Định.</li>
+
+<li>✔ Cung cấp kiến thức về nước mắm nguyên chất.</li>
+
+<li>✔ Thu hút khách hàng thông qua SEO.</li>
+
+<li>✔ Gia tăng tỷ lệ mua hàng online.</li>
+
+</ul>
+
+</div>
+
+<div class="bg-white p-8 rounded-3xl">
+
+<h3 class="text-headline-sm font-bold text-primary mb-5">
+
+🔍 Bộ từ khóa SEO mục tiêu
+
+</h3>
+
+<div class="flex flex-wrap gap-3 mb-5">
+
+    <span class="px-4 py-2 rounded-full bg-amber-rich/10">Nước mắm Quy Hải Bình Định</span>
+
+    <span class="px-4 py-2 rounded-full bg-amber-rich/10">Nước mắm truyền thống cao cấp</span>
+
+    <span class="px-4 py-2 rounded-full bg-amber-rich/10">Nước mắm Bình Định ngon</span> 
+
+    <span class="px-4 py-2 rounded-full bg-amber-rich/10">Nước mắm nhĩ Tam Quan</span> 
+
+    <span class="px-4 py-2 rounded-full bg-amber-rich/10">Nước mắm cá cơm nguyên chất</span> 
+
+    <span class="px-4 py-2 rounded-full bg-amber-rich/10">Nước mắm cốt nguyên chất</span>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Promo Banner -->
+<section class="py-12 md:py-20 px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto">
+<div class="relative overflow-hidden bg-white rounded-3xl border border-amber-rich/10 shadow-xl group">
+<div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none grain-texture"></div>
+<div class="relative z-10 flex flex-col lg:flex-row items-center justify-between p-10 md:p-16 gap-10">
+<div class="flex-1 text-center lg:text-left">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-rich/10 text-amber-rich font-label-caps text-[11px] uppercase tracking-widest mb-6">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-rich animate-pulse"></span>
+                        Ưu đãi đặc biệt từ Quy Hải
+                    </div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary mb-4">MIỄN PHÍ VẬN CHUYỂN TOÀN QUỐC</h2>
+<p class="font-body-md text-body-lg text-on-surface-variant">Dành cho tất cả các đơn hàng từ 2 sản phẩm trở lên.</p>
+</div>
+<div class="flex items-center gap-8">
+<div class="hidden sm:flex items-center justify-center w-20 h-20 rounded-full bg-amber-rich/5 text-amber-rich border border-amber-rich/20">
+<span class="material-symbols-outlined text-4xl">local_shipping</span>
+</div>
+<button class="bg-amber-rich text-white px-12 py-4 rounded-full font-headline-sm text-body-md hover:bg-amber-rich/90 hover:scale-105 transition-all shadow-lg active:scale-95">
+                        Mua sắm ngay
+                    </button>
+</div>
+</div>
+<div class="absolute -right-20 -bottom-20 w-64 h-64 bg-amber-rich/5 rounded-full blur-3xl group-hover:bg-amber-rich/10 transition-colors duration-700"></div>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-center md:items-end mb-16 gap-6 text-center md:text-left">
+<div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary">Sản phẩm nổi bật</h2>
+<div class="w-20 h-1.5 bg-amber-rich mt-4 mx-auto md:mx-0 rounded-full"></div>
+</div>
+<a class="text-amber-rich font-label-caps text-label-caps flex items-center gap-2 hover:gap-4 transition-all font-bold group" href="#">
+                XEM TẤT CẢ SẢN PHẨM <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+<section class="py-16 px-4 md:px-8 bg-slate-50">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-slate-800 mb-3">Kiến thức nước mắm</h2>
+      <p class="text-slate-500 max-w-xl mx-auto text-sm md:text-base">
+        Chia sẻ kiến thức hữu ích về nước mắm truyền thống, giúp lựa chọn sản phẩm chất lượng và hiểu rõ giá trị Quy Hải.
+      </p>
+    </div>
+
+    <div class="space-y-6">
+      <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition duration-300 flex flex-col sm:flex-row h-full">
+        <div class="sm:w-1/3 aspect-[16/10] sm:aspect-auto min-h-[180px]">
+          <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=600&q=80" 
+               class="h-full w-full object-cover" alt="Cách phân biệt">
+        </div>
+        <div class="p-5 sm:w-2/3 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold text-amber-600 uppercase tracking-wider">Kiến thức</span>
+            <h3 class="text-lg font-bold text-slate-800 mt-1 mb-2 hover:text-amber-600 transition">
+              <a href="#">Cách phân biệt nước mắm truyền thống và nước mắm công nghiệp</a>
+            </h3>
+            <p class="text-sm text-slate-500 line-clamp-2">
+              Hướng dẫn nhận biết nước mắm truyền thống
+            </p>
+          </div>
+          <a href="#" class="text-sm font-medium text-amber-600 hover:underline mt-3 block">Đọc thêm →</a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition duration-300 flex flex-col sm:flex-row h-full">
+        <div class="sm:w-1/3 aspect-[16/10] sm:aspect-auto min-h-[180px]">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=600&q=80" 
+               class="h-full w-full object-cover" alt="Nước mắm Tam Quan">
+        </div>
+        <div class="p-5 sm:w-2/3 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold text-amber-600 uppercase tracking-wider">Đặc sản</span>
+            <h3 class="text-lg font-bold text-slate-800 mt-1 mb-2 hover:text-amber-600 transition">
+              <a href="#">Vì sao nước mắm Tam Quan nổi tiếng?</a>
+            </h3>
+            <p class="text-sm text-slate-500 line-clamp-2">
+              Khám phá bí quyết tạo nên hương vị đặc trưng
+            </p>
+          </div>
+          <a href="#" class="text-sm font-medium text-amber-600 hover:underline mt-3 block">Đọc thêm →</a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition duration-300 flex flex-col sm:flex-row h-full">
+        <div class="sm:w-1/3 aspect-[16/10] sm:aspect-auto min-h-[180px]">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=600&q=80" 
+               class="h-full w-full object-cover" alt="Bí quyết chọn">
+        </div>
+        <div class="p-5 sm:w-2/3 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold text-amber-600 uppercase tracking-wider">Mẹo chọn mua</span>
+            <h3 class="text-lg font-bold text-slate-800 mt-1 mb-2 hover:text-amber-600 transition">
+              <a href="#">Bí quyết chọn nước mắm nguyên chất cho gia đình</a>
+            </h3>
+            <p class="text-sm text-slate-500 line-clamp-2">
+              Những tiêu chí quan trọng giúp người tiêu dùng 
+            </p>
+          </div>
+          <a href="#" class="text-sm font-medium text-amber-600 hover:underline mt-3 block">Đọc thêm →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Main Product -->
+<div class="lg:col-span-2 group">
+<div class="bg-white rounded-3xl overflow-hidden flex flex-col md:flex-row shadow-sm hover:shadow-2xl transition-all duration-700 h-full border border-outline-variant/10 relative">
+<div class="md:w-1/2 bg-surface-container-low flex items-center justify-center p-12 overflow-hidden relative">
+<img alt="Quy Hải Thượng Hạng" class="h-full w-full object-contain group-hover:scale-105 transition-transform duration-1000 z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-nX_uubUYpGIU80Sq7QLfyE_tCDWHxn2-s7aRL5bjSt_d4Zl_oqaupegFuP6TtbmYBGesr1S9rfVFqZojF6BKOdnUZXlKRDplVINFX5J2UccBqlp7eGuR0hdNLWntc5txBccW8om8m2pmIYEmy2j1hmnzmVOdl4bkKzCSpjnBbPoSL-j952yDO_xGRu3czgCnvgjD4EIpjfSN80A2JzeFT3n8mn17U5e9q2s0itNPzcnCZ0lCSann0glRBMladw8rkKIKOQWfuT4">
+<div class="absolute inset-0 bg-gradient-to-t from-white/20 to-transparent"></div>
+</div>
+<div class="md:w-1/2 p-10 md:p-14 flex flex-col justify-center">
+<div class="flex mb-5">
+<span class="text-sea-deep font-label-caps text-[10px] uppercase tracking-widest bg-tertiary-fixed/40 px-4 py-1 rounded-full font-bold">Best Seller</span>
+</div>
+<h3 class="font-display-lg text-headline-md text-primary mb-4">Quy Hải Thượng Hạng</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">Nước mắm nhỉ cốt đặc biệt, được ủ từ cá cơm than chọn lọc, độ đạm tự nhiên cao nhất.</p>
+<div class="font-display-lg text-headline-sm text-amber-rich mb-10 flex items-baseline gap-2">
+                            90.000 VNĐ <span class="text-sm font-body-md text-outline tracking-normal">/ chai 500ml</span>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex-1 bg-primary text-white py-4 rounded-xl font-headline-sm text-sm hover:bg-primary/90 transition-all shadow-md active:scale-95">Mua ngay</button>
+<button class="flex-1 border border-primary/20 text-primary py-4 rounded-xl font-headline-sm text-sm hover:bg-primary/5 transition-all active:scale-95">Chi tiết</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Promo Card -->
+<div class="bg-primary p-12 rounded-3xl flex flex-col justify-center text-white relative overflow-hidden border border-white/5 shadow-xl group hover:-translate-y-2 transition-all duration-500">
+<div class="relative z-10">
+<div class="w-12 h-1.5 bg-amber-rich mb-8 rounded-full"></div>
+<h3 class="font-display-lg text-headline-md mb-6 text-secondary-fixed">Combo Gia Đình</h3>
+<p class="font-body-md text-body-md text-white/80 mb-10 leading-relaxed">Trọn bộ hương vị truyền thống cho căn bếp ấm cúng. Tiết kiệm 15% khi mua set 6 chai.</p>
+<button class="w-full bg-amber-rich text-white py-4 rounded-xl font-headline-sm text-sm hover:bg-amber-rich/90 transition-all shadow-lg active:scale-95">Săn ưu đãi ngay</button>
+</div>
+<div class="absolute -bottom-16 -right-16 w-56 h-56 bg-amber-rich/10 rounded-full blur-3xl group-hover:scale-125 transition-transform duration-1000"></div>
+<div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none grain-texture"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-low/50">
+<div class="max-w-container-max mx-auto text-center mb-20">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Giá trị cốt lõi của Quy Hải</h2>
+<p class="font-body-md text-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed">Chúng tôi cam kết mang đến những sản phẩm tốt nhất, giữ trọn hương vị biển cả trong từng bữa ăn.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-container-max mx-auto">
+<div class="p-10 bg-white border border-outline-variant/30 rounded-3xl hover:border-amber-rich hover:shadow-xl hover:-translate-y-1 transition-all duration-500 group text-center lg:text-left">
+<div class="w-16 h-16 bg-amber-rich/5 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-amber-rich group-hover:text-white transition-all duration-500 mx-auto lg:mx-0">
+<span class="material-symbols-outlined text-3xl">update</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">Thời đại</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed text-justify">Không ngừng đổi mới, phát triển phù hợp với xu hướng tiêu dùng hiện đại.</p>
+</div>
+<div class="p-10 bg-white border border-outline-variant/30 rounded-3xl hover:border-amber-rich hover:shadow-xl hover:-translate-y-1 transition-all duration-500 group text-center lg:text-left">
+<div class="w-16 h-16 bg-amber-rich/5 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-amber-rich group-hover:text-white transition-all duration-500 mx-auto lg:mx-0">
+<span class="material-symbols-outlined text-3xl">verified</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">Thành thật</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed text-justify">Cam kết mang đến sản phẩm chất lượng, an toàn và minh bạch với khách hàng.</p>
+</div>
+<div class="p-10 bg-white border border-outline-variant/30 rounded-3xl hover:border-amber-rich hover:shadow-xl hover:-translate-y-1 transition-all duration-500 group text-center lg:text-left">
+<div class="w-16 h-16 bg-amber-rich/5 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-amber-rich group-hover:text-white transition-all duration-500 mx-auto lg:mx-0">
+<span class="material-symbols-outlined text-3xl">restaurant</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">Thưởng thức</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed text-justify">Mang đến hương vị đậm đà, thơm ngon cho bữa cơm gia đình Việt.</p>
+</div>
+<div class="p-10 bg-white border border-outline-variant/30 rounded-3xl hover:border-amber-rich hover:shadow-xl hover:-translate-y-1 transition-all duration-500 group text-center lg:text-left">
+<div class="w-16 h-16 bg-amber-rich/5 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-amber-rich group-hover:text-white transition-all duration-500 mx-auto lg:mx-0">
+<span class="material-symbols-outlined text-3xl">history</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">Truyền thống</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed text-justify">Gìn giữ và phát huy giá trị nghề làm nước mắm truyền thống miền Trung.</p>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface overflow-hidden relative">
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Khách hàng nói gì về Quy Hải</h2>
+<div class="flex justify-center gap-1">
+<span class="material-symbols-outlined text-amber-rich text-lg fill-1">star</span>
+<span class="material-symbols-outlined text-amber-rich text-lg fill-1">star</span>
+<span class="material-symbols-outlined text-amber-rich text-lg fill-1">star</span>
+<span class="material-symbols-outlined text-amber-rich text-lg fill-1">star</span>
+<span class="material-symbols-outlined text-amber-rich text-lg fill-1">star</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="bg-white p-12 rounded-3xl shadow-sm hover:shadow-md transition-all border border-outline-variant/20 relative group">
+<p class="font-body-md text-body-lg text-on-surface-variant mb-10 relative z-10 leading-relaxed italic text-justify">"Tôi thực sự ấn tượng ngay từ lần đầu sử dụng. Nước mắm có màu hổ phách rất đẹp, vị mặn thanh đầu lưỡi và hậu vị ngọt sâu của cá cơm tươi. Xứng đáng là cực phẩm truyền thống!"</p>
+<div class="flex items-center gap-5 mt-auto">
+<div class="w-14 h-14 rounded-full overflow-hidden border border-outline-variant/20 shadow-sm"><img alt="Chị Minh Anh" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-foZduqe8hpMkDcFpKsEc8tgtPbzHahL9sD4DarAgxY9MRlaHKbsseGmF6gDTD2Cg0fRNNt4eHgCKMqsv_DjmZJIJgHq-LkF7Q1EzMJrImctHEfk_Uk_SlCSmMQywTJwa1YQ0-bwtzKCRmPkpnRGARsTlI6bdQAN_48ApN9fQZMDhOUo60ONVSAoYelsWLTj8qK35IWRs8xxmPfFqBDyCfvI4wuYiMDpzTrcSJGnJIkBtkQSPvdTu9rxPyPoQxr5gLREiU7IVTB0"></div>
+<div>
+<p class="font-headline-sm text-body-md text-primary font-bold">Chị Minh Anh</p>
+<p class="font-label-caps text-[10px] uppercase tracking-widest text-outline">Nội trợ, TP. HCM</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-12 rounded-3xl shadow-sm hover:shadow-md transition-all border border-outline-variant/20 relative group scale-105 z-10 ring-1 ring-amber-rich/10">
+<p class="font-body-md text-body-lg text-on-surface-variant mb-10 relative z-10 leading-relaxed italic text-justify">"Màu sắc hổ phách rất đẹp, chỉ cần dùng một ít là món kho đã lên màu chuẩn và dậy mùi thơm lừng cả gian bếp."</p>
+<div class="flex items-center gap-5 mt-auto">
+<div class="w-14 h-14 rounded-full overflow-hidden border border-outline-variant/20 shadow-sm"><img alt="Anh Hoàng Nam" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDunQpxf4EFDeIbCiL0_RUwxv5ifj1odTCP0jMt3NS2eeJD0D8MRh94hF9jH93daObd-9tAJCK2V8lOydMXbudJhFhDK7UZytU_xTTvg3-X4OpBhIi-GX60idc4WNOv460bjQAMxRwKWnMl5UmB93NwBnwtXvcg3MaGG7z4-oXe2-8daYNM_JCktcMW4WKuuXI7Bf1-S34jenJA6u_6vineYxLkVzaZ9VcUIxXz9-IpJ-WFx6X_A9KdfrxLLJlP4GPWcTj-Xms1nN8"></div>
+<div>
+<p class="font-headline-sm text-body-md text-primary font-bold">Anh Hoàng Nam</p>
+<p class="font-label-caps text-[10px] uppercase tracking-widest text-outline">Đầu bếp, Hà Nội</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-12 rounded-3xl shadow-sm hover:shadow-md transition-all border border-outline-variant/20 relative group">
+<p class="font-body-md text-body-lg text-on-surface-variant mb-10 relative z-10 leading-relaxed italic text-justify">"Nước mắm đóng gói rất cẩn thận và sang trọng, làm quà biếu đối tác hay người thân đều vô cùng ý nghĩa."</p>
+<div class="flex items-center gap-5 mt-auto">
+<div class="w-14 h-14 rounded-full overflow-hidden border border-outline-variant/20 shadow-sm"><img alt="Bác Hữu Phước" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMt6k4yhUcF2kjWiTIt_2edIdApBL3PSjMNdXFwWhUcxPY-a0CuRogDApNVygN3S-N3uSbWVXfRCKYOzoLOMmIaXjURaw_AHcUnM5BKLW1yA3rMDIPrA6ESawJHkKFTuK4XKLwJaNb1Peq2p9JMUH9sQwHDNVmMFNBbExVWFX4P1z3jS81KHTCN3-KglYyD1JBFQ__TgcyCZa7wJcFKgqfdl1cus6l5GY3U687knNC4gCfHgRb_lZdAXHGKwdLghaIRhecLK99dUc"></div>
+<div>
+<p class="font-headline-sm text-body-md text-primary font-bold">Bác Hữu Phước</p>
+<p class="font-label-caps text-[10px] uppercase tracking-widest text-outline">Hưu trí, Đà Nẵng</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto bg-primary rounded-[3rem] p-12 md:p-24 text-center relative overflow-hidden shadow-2xl border-2 border-amber-rich/20">
+<div class="absolute inset-0 opacity-5 pointer-events-none grain-texture"></div>
+<div class="relative z-10">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-8 max-w-3xl mx-auto leading-tight">Mang hương vị biển cả đến từng bữa cơm gia đình</h2>
+<p class="font-body-md text-body-lg text-white/80 mb-14 max-w-2xl mx-auto leading-relaxed">Hành trình bảo tồn giá trị truyền thống Việt trong từng giọt nước mắm tinh khiết.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="w-full sm:w-auto bg-amber-rich text-white px-12 py-5 rounded-full font-headline-sm text-body-md hover:bg-amber-rich/90 hover:scale-105 transition-all shadow-xl active:scale-95">Đặt mua ngay</button>
+<button class="w-full sm:w-auto border-2 border-white/20 text-white px-12 py-5 rounded-full font-headline-sm text-body-md hover:bg-white/10 transition-colors active:scale-95">Liên hệ tư vấn</button>
+</div>
+</div>
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-amber-rich/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-amber-rich/10 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-highest/50 text-on-surface pt-24 border-t border-outline-variant/20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 lg:gap-gutter">
+<div class="lg:col-span-1"><div class="mb-8"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf-AJxu5TXkZ6xo6ThcaXXEceaKTS1eVDmZzpOyl8B1SQ2COTWM2hc3aOoMJfZvMNFRRP99r8pUoezAk2GB87C_3leC26IbcMVxLrWJ0UjQ3ClffZgssHQs_5p4N9_kr2zIJFVxNPRdQLn9oESzONly0nk4VFjNfWIBsA44gUIhbPqrTvaOnAUcSalwhte0vxRki0dlrlYLYSi_ZMursu83sEVj3hSLRvVt9NPeQCn4QO-_Fdegtcky-Rmv7EYSR4V_xyiLNQGrcU" alt="Quy Hải Logo" class="h-20 w-auto object-contain" style="mix-blend-mode: multiply;"></div>
+
+<p class="font-body-md text-on-surface-variant mb-10 leading-relaxed text-[15px]">Quy Hải tự hào là thương hiệu nước mắm truyền thống Bình Định được sản xuất từ cá cơm tươi theo phương pháp ủ chượp truyền thống, mang đến hương vị nguyên chất cho mọi gia đình Việt.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all group" href="#">
+<span class="material-symbols-outlined text-xl">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all group" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all group" href="#">
+<span class="material-symbols-outlined text-xl">mail</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-headline-sm text-[18px] text-primary mb-10 font-bold uppercase tracking-wider">Liên hệ</h4>
+<ul class="space-y-6 font-body-md text-[15px] text-on-surface-variant">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-amber-rich mt-0.5">location_on</span>
+<span class="">20 Tăng Nhơn Phú, Phước Long B, TP. Hồ Chí Minh</span>
+
+
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-amber-rich">call</span>
+<span class="">Hotline: 079-548-5430</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-amber-rich">email</span>
+<span class="">Email: quyhainuocmam@gmail.com</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-[18px] text-primary mb-10 font-bold uppercase tracking-wider">Khám phá</h4>
+<ul class="space-y-4 font-body-md text-[15px] text-on-surface-variant">
+<li class=""><a class="hover:text-primary transition-colors flex items-center gap-2 group" href="#"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant group-hover:bg-amber-rich transition-colors"></span> Trang chủ</a></li>
+<li class=""><a class="hover:text-primary transition-colors flex items-center gap-2 group" href="#"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant group-hover:bg-amber-rich transition-colors"></span> Giới thiệu</a></li>
+<li class=""><a class="hover:text-primary transition-colors flex items-center gap-2 group" href="#"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant group-hover:bg-amber-rich transition-colors"></span> Sản phẩm</a></li>
+<li class=""><a class="hover:text-primary transition-colors flex items-center gap-2 group" href="#"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant group-hover:bg-amber-rich transition-colors"></span> Tin tức</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-[18px] text-primary mb-10 font-bold uppercase tracking-wider">Chính sách</h4>
+<ul class="space-y-4 font-body-md text-[15px] text-on-surface-variant">
+<li class=""><a class="hover:text-primary transition-colors flex items-center gap-2 group" href="#"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant group-hover:bg-amber-rich transition-colors"></span> Chính sách giao hàng</a></li>
+<li class=""><a class="hover:text-primary transition-colors flex items-center gap-2 group" href="#"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant group-hover:bg-amber-rich transition-colors"></span> Chính sách đổi trả</a></li>
+<li class=""><a class="hover:text-primary transition-colors flex items-center gap-2 group" href="#"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant group-hover:bg-amber-rich transition-colors"></span> Chính sách bảo mật</a></li>
+<li class=""><a class="hover:text-primary transition-colors flex items-center gap-2 group" href="#"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant group-hover:bg-amber-rich transition-colors"></span> Câu hỏi thường gặp</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-outline-variant/20 px-margin-mobile md:px-margin-desktop py-10 text-center font-body-md text-[14px] text-on-surface-variant/70">
+
+    <p class=""> Copyright Tinh hoa nước mắm truyền thống Việt Nam. Bảo lưu mọi quyền.</p>
+</div>
+</footer>
+<script>
+    // Micro-interaction for header scroll effects
+    const header = document.getElementById('main-header');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) {
+            header.classList.add('py-2', 'shadow-lg', 'bg-white/95');
+            header.classList.remove('py-4', 'bg-surface/90');
+        } else {
+            header.classList.remove('py-2', 'shadow-lg', 'bg-white/95');
+            header.classList.add('py-4', 'bg-surface/90');
+        }
+    });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>
